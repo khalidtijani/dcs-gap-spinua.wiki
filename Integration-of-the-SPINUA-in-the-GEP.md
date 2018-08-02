@@ -11,7 +11,8 @@ Finally, it is important to stress the fact that this version can work only with
 
 
 Available SPINUA processing Step
---------------------------------
+--------------------------------[SPINUA-Step 01: The Splitter](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-1)
+
 
 * [SPINUA-Step 01: The Splitter](../src/main/app-resources/spinua-step-1/README.md)
 * [SPINUA-Step 02: SLC data download](src/main/app-resources/spinua-step-2)
