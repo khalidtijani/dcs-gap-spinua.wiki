@@ -13,7 +13,7 @@ Finally, it is important to stress the fact that this version can work only with
 Available SPINUA processing Step
 --------------------------------
 
-* [SPINUA-Step 01: The Splitter](src/main/app-resources/spinua-step-1/)
+* [SPINUA-Step 01: The Splitter](../src/main/app-resources/spinua-step-1/)
 * [SPINUA-Step 02: SLC data download](src/main/app-resources/spinua-step-2)
 * [SPINUA-Step 03: Supermaster Selection](src/main/app-resources/spinua-step-3)
 * [SPINUA-Step 04: DEM pre-processing](src/main/app-resources/spinua-step-4)
