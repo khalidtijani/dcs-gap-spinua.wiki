@@ -11,17 +11,18 @@ Finally, it is important to stress the fact that this version can work only with
 
 
 Available SPINUA processing Step
---------------------------------[SPINUA-Step 01: The Splitter](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-1)
+--------------------------------
+[SPINUA-Step 01: The Splitter](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-1)
 
 
-* [SPINUA-Step 01: The Splitter](../src/main/app-resources/spinua-step-1/README.md)
-* [SPINUA-Step 02: SLC data download](src/main/app-resources/spinua-step-2)
-* [SPINUA-Step 03: Supermaster Selection](src/main/app-resources/spinua-step-3)
-* [SPINUA-Step 04: DEM pre-processing](src/main/app-resources/spinua-step-4)
-* [SPINUA-Step 05: Configuration and Interferogram Generation](src/main/app-resources/spinua-step-5)
-* [SPINUA-Step 06: Geocoding](src/main/app-resources/spinua-step-6)
-* [SPINUA-Step 07: Crop and Persistent Scatterers Candidate](src/main/app-resources/spinua-step-7)
-* [SPINUA-Step 08: Patch Processing and Final Delivery](src/main/app-resources/spinua-step-8)
+* [SPINUA-Step 01: The Splitter](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-1)
+* [SPINUA-Step 02: SLC data download](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-2)
+* [SPINUA-Step 03: Supermaster Selection](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-3)
+* [SPINUA-Step 04: DEM pre-processing](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-4)
+* [SPINUA-Step 05: Configuration and Interferogram Generation](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-5)
+* [SPINUA-Step 06: Geocoding](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-6)
+* [SPINUA-Step 07: Crop and Persistent Scatterers Candidate](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-7)
+* [SPINUA-Step 08: Patch Processing and Final Delivery](https://github.com/khalidtijani/dcs-gap-spinua/tree/master/src/main/app-resources/spinua-step-8)
 
 
 
