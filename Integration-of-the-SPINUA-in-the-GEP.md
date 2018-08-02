@@ -11,8 +11,9 @@ Finally, it is important to stress the fact that this version can work only with
 
 ![Displacementmap1](https://github.com/khalidtijani/dcs-gap-spinua/blob/master/spinua/img/Displacement_map_GEP_withSPINUA.png)
 **Fig.1: Displacement map obtained by processing a Sentinel-1 data-set with SPINUA version implemented on GEP. Two main areas exhibit displacement average velocities above 1 cm/year according to the colorbar on the bottom right corner.**
+
 ![Displacementmap1](https://github.com/khalidtijani/dcs-gap-spinua/blob/master/spinua/img/Displacement_map_GEP_withSPINUA2.png)
-**Fig. 2: Examples of non-linear displacement trends obtained with the SPINUA version deployed on GEP. **
+**Fig. 2: Examples of non-linear displacement trends obtained with the SPINUA version deployed on GEP.**
 
 
 Available SPINUA processing Step
