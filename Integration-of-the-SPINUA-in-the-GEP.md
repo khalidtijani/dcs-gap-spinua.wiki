@@ -16,6 +16,7 @@ Finally, it is important to stress the fact that this version can work only with
 **Fig. 2: Examples of non-linear displacement trends obtained with the SPINUA version deployed on GEP.**
 
 As illustrated in the following figure, the present version SPINUA software allows the generation of the Persistent Scatterers displacement maps in both shapefile and kml formats.
+
 ![Displacementmap1](https://github.com/khalidtijani/dcs-gap-spinua/blob/master/spinua/img/Displacement_map_GEP_withSPINUA_folder.png)
 **Fig. 3: GIS and kml (Google Earth) formats available for the displacement maps generated with the SPINUA version deployed on GEP.**
 
