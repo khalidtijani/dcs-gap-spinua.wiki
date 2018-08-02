@@ -11,6 +11,8 @@ Moreover, security and SPINUA rights were also taken into account in the present
 The result of this activity shows that the following software must be available in order to perform a successful porting of SPINUA: SNAP, DORIS, Matlab, gcc and a bash script interpreter. According to the interactions with GEP technical support, the major issue is related to the need to run Matlab code in the Cloud Developer Sandbox. A possible workaround has been proposed and positively evaluated by the GEP technical support.
 
 The work described in this report was done under ESA contract. Responsibility for the contents resides in the author or organisation that prepared it.
+
 Names of authors:
+
 DIF – Maria Teresa Chiaradia, Khalid Tijani, Raffaele Nutricato, Alberto Morea, Davide Oscar Nitti
 CNR-ISSIA – Fabio Bovenga
