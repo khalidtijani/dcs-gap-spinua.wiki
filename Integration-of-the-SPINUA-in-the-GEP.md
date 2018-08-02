@@ -6,9 +6,11 @@ SPINUA (Stable Point Interferometry even over Unurbanized Areas) is a PSI-like a
 
 The documentation is related to a real test performed by processing Sentinel-1 data over two areas located in Sicily (Italy) one affected by a subsidence and the other one by an infrustructure instability.
 The following two figures shows the results obtained. These results can be replicated by GEP users by following the instructions indicated in the SPINUA github webpage.
-Finally, it is important to stress the fact that this version can work only with small areas (less than 1km  1km) due to the fact that the atmospheric artifacts are estimated with a linear model which is not suitable for large areas. It is evident that in the case of large areas these can be split into smaller overlapping sub-areas, then processed separately and finally stitched. This opens also interesting perspectives in terms of exploitation of multiprocessing approaches in order to quickly process in parallel multiple patches.
+Finally, it is important to stress the fact that this version can work only with small areas (less than 1km x 1km) due to the fact that the atmospheric artifacts are estimated with a linear model which is not suitable for large areas. It is evident that in the case of large areas these can be split into smaller overlapping sub-areas, then processed separately and finally stitched. This opens also interesting perspectives in terms of exploitation of multiprocessing approaches in order to quickly process in parallel multiple patches.
 
-![Displacement map obtained by processing a Sentinel-1 data-set with SPINUA version implemented on GEP. Two main areas exhibit displacement average velocities above 1 cm/year according to the colorbar on the bottom right corner. ](https://github.com/khalidtijani/dcs-gap-spinua/blob/master/spinua/img/Displacement_map_GEP_withSPINUA.png)
+![Displacementmap1](https://github.com/khalidtijani/dcs-gap-spinua/blob/master/spinua/img/Displacement_map_GEP_withSPINUA.png)
+
+**Fig.1: Displacement map obtained by processing a Sentinel-1 data-set with SPINUA version implemented on GEP. Two main areas exhibit displacement average velocities above 1 cm/year according to the colorbar on the bottom right corner. **
 
 Available SPINUA processing Step
 --------------------------------
